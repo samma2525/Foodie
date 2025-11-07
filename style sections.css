@@ -1,0 +1,85 @@
+@font-face {
+    font-family: 'Crazy Blocks';
+    src: url('Crazy Blocks.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Varela Round";
+    src: url('VarelaRound-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    background-color: #ffb326;
+}
+
+#MainPart {
+    max-width: 600px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #A30000;
+    font-family: 'Crazy Blocks', sans-serif;
+    text-align: center;
+    font-size: 60px;
+}
+
+p {
+    color: #06061F;
+    font-family: 'Varela Round';
+    text-align: center;
+}
+
+#imagesCard {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.meal-card {
+    flex: 1;
+    background-color: #F0A926;
+    border: 2px solid #e99f15;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(226, 0, 0, 0.61);
+}
+
+.meal-card:hover {
+    transform: scale(1.04);
+}
+
+.meal-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 2px solid;
+    border-color: #A30000;
+    margin-right: 15px;
+    float: left;
+}
+
+.meal-card p {
+    text-align: left;
+}
+
+h4 {
+    color: #A30000;
+    font-family: 'Crazy Blocks', sans-serif;
+    font-size: 30px;
+}
+
+.Copyrights {
+    opacity: 0.4;
+}
+
+.Copyrights:hover {
+    opacity: 1;
+}

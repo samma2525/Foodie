@@ -1,0 +1,75 @@
+@font-face {
+    font-family: 'Crazy Blocks';
+    src: url('Crazy Blocks.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Varela Round";
+    src: url('VarelaRound-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    background-color: #ffb326;
+}
+
+h2 {
+    color: #A30000;
+    font-family: 'Crazy Blocks', sans-serif;
+    font-size: 35px;
+}
+
+p {
+    color: #06061F;
+    font-family: 'Varela Round';
+    text-align: center;
+}
+
+h1 {
+    color: #A30000;
+    font-family: 'Crazy Blocks', sans-serif;
+    text-align: center;
+    font-size: 60px;
+}
+
+#MealsBar {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px
+}
+
+#MealsBar section {
+    flex: 1;
+    background-color: #F0A926;
+    padding: 20px;
+    border: 2px solid #e99f15;
+    border-radius: 15px;
+    text-align: center;
+}
+
+#MealsBar section:hover {
+    transform: scale(1.1);
+}
+
+.meal-link {
+    text-decoration: none;
+    color: inherit;
+    flex: 1;
+}
+
+.MainPart {
+    max-width: 600px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.Copyrights {
+    opacity: 0.4;
+}
+
+.Copyrights:hover {
+    opacity: 1;
+}
